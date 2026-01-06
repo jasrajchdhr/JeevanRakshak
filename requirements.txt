@@ -1,1 +1,5 @@
 streamlit
+groq
+python-dotenv
+streamlit-js-eval
+geopy
